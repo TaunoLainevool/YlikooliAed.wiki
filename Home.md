@@ -1,1 +1,1 @@
-Welcome to the YlikooliAed wiki!
+Siia tuleb 8. rühma igapäevased sissekanded arendusprotsessi kohta.
