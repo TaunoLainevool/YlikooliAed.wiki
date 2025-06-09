@@ -1,0 +1,6 @@
+* [Home](https://github.com/TaunoLainevool/YlikooliAed/wiki)
+* [09.06.2025](https://github.com/TaunoLainevool/YlikooliAed/wiki/09.06.2025)
+  * [Ralf](https://github.com/TaunoLainevool/YlikooliAed/wiki/09.06.2025-Ralf)
+  * [Renat](https://github.com/TaunoLainevool/YlikooliAed/wiki/09.06.2025-Renat)
+  * [Tauno](https://github.com/TaunoLainevool/YlikooliAed/wiki/09.06.2025-Tauno)
+  * [Carl-Eric](https://github.com/TaunoLainevool/YlikooliAed/wiki/09.06.2025-Carl%E2%80%90Eric)
