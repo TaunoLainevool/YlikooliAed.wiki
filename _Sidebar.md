@@ -14,6 +14,6 @@
 <summary><a href="placeholder.ee">10.06.2025</a>
 <br>
 <a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/10.06.2025-Renat">Renat</a>
-
+</details>
 <br>
 </details>
