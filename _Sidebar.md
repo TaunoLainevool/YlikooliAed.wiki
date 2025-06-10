@@ -19,3 +19,6 @@
 <a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/10.06.2025-Ralf">Ralf</a>
 <br>
 </details>
+<details>
+<summary><a href="placeholder">11.06.2025</summary>
+</details>
