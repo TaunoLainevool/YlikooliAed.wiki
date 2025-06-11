@@ -24,7 +24,7 @@
 </details>
 
 <details>
-<summary><a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/placeholderr">11.06.2025</summary>
+<summary><a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/11.06.2025">11.06.2025</summary>
 <a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/11.06.2025-Carl%E2%80%90Eric">Carl-Eric</a>
 <br>
 <a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/11.06.2025-Ralf">Ralf</a>
