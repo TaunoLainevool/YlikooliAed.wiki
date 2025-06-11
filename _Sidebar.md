@@ -10,6 +10,7 @@
 <br>
 <a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/09.06.2025-Carl%E2%80%90Eric">Carl-Eric</a>
 </details>
+
 <details>
 <summary><a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/10.06.2025">10.06.2025</a></summary>
 <a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/10.06.2025-Renat">Renat</a>
@@ -21,8 +22,9 @@
 <a href="...">Tauno</a>
 <br>
 </details>
+
 <details>
-<summary><a href="placeholder">11.06.2025</summary>
+<summary><a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/placeholderr">11.06.2025</summary>
 <a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/11.06.2025-Carl%E2%80%90Eric">Carl-Eric</a>
 <br>
 <a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/11.06.2025-Ralf">Ralf</a>
@@ -30,3 +32,13 @@
 <a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/11.06.2025-Renat">Renat</a>
 <br>
 </details>
+
+<details>
+<summary><a href="">12.06.2025</summary>
+<a href="">Ralf</a>
+<br>
+<a href="">Tauno</a>
+<br>
+<a href="">Renat</a>
+<br>
+<a href="">Carl-Eric</a>
