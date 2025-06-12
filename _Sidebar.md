@@ -41,7 +41,7 @@
 <br>
 <a href="">Renat</a>
 <br>
-<a href="">Carl-Eric</a>
+<a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/12.06.2025-Carl%E2%80%90Eric">Carl-Eric</a>
 </details>
 
 <details>
