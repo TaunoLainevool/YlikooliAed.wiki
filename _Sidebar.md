@@ -50,7 +50,7 @@
 <br>
 <a href="">Tauno</a>
 <br>
-<a href="">Renat</a>
+<a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/13.06.2025-Renat">Renat</a>
 <br>
 <a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/13.06.2025-Carl%E2%80%90Eric">Carl-Eric</a>
 </details>
