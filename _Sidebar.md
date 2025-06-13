@@ -46,7 +46,7 @@
 
 <details>
 <summary><a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/13.06.2025">13.06.2025</summary>
-<a href="">Ralf</a>
+<a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/13.06.2025-Ralf">Ralf</a>
 <br>
 <a href="">Tauno</a>
 <br>
