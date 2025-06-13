@@ -52,5 +52,17 @@
 <br>
 <a href="">Renat</a>
 <br>
+<a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/13.06.2025-Carl%E2%80%90Eric">Carl-Eric</a>
+</details>
+
+
+<details>
+<summary><a href="">15.06.2025</summary>
+<a href="">Ralf</a>
+<br>
+<a href="">Tauno</a>
+<br>
+<a href="">Renat</a>
+<br>
 <a href="">Carl-Eric</a>
 </details>
