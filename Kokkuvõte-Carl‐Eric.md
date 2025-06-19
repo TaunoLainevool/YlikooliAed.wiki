@@ -1,4 +1,5 @@
 Nonii siis- asi ants. Ma tegelsin mängu loogika ja scriptidega selle projekti juures. Ja see kood on püha _spaghetti_ kood _chef's kiss_. Aga ilma selle koodita, ei töötaks mitte kui midagi seal. Kõige hullem oli muidugi andmebaasist saada tegelastele mingi dialoog külge, kuna enne olin teinud, et Unitys sisestad kõik vajalikud asjad ära ja ei pea muretsema enam. Klient ikka soovis, et küsimused tuleksid andmebaasist, nii et viimasel nädalal muutsin dialoogide loogikat, et need võtaksid küsimusi andmebaasist. Ilge kamm oli saada nii, et tegelane räägiks __ainult__ oma mänguga seotud dialoogiridasid. Et mingi tegelane oksendaks välja kõik võimalikud asjad- see oli kerge. Siis olid muidugi valikvastused. Nende õigel kohal kuvamine oli mõnus ajuragistamine, aga sain tehtud. 
 ### Õppimiskohad
 1. _Back-end_ ikka enne valmis, kui hakkad mässama _front-end_'iga, ma sain seda teada kõige paremat viisi(_omad vitsad peksavad_)
-2. 
+2. Kui oled pikka aega ühes kohas, ole kindel, et sul on mugavused kaasas, sest peale teist tundi hakkab juba ülikoolihiir ketta ajama, kui mingi osa koodist ei tööta ja hiir on ebamugav
+3. Võta paus enda vaimse tervise nimel. Teise nädala kolmapäevaks tuli juba suust välja sellist juttu, et saadetakse kohe ka Seewaldi
