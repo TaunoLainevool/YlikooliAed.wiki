@@ -89,3 +89,14 @@
 <br>
 <a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/18.06.2025-Carl%E2%80%90Eric">Carl-Eric</a>
 </details>
+
+<details>
+<summary><a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/19.06.2025">19.06.2025</a></summary>
+<a href="">Ralf</a>
+<br>
+<a href="">Tauno</a>
+<br>
+<a href="">Renat</a>
+<br>
+<a href="">Carl-Eric</a>
+</details>
