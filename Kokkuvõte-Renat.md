@@ -4,7 +4,7 @@ Kahe nädala jooksul mängu arendades oli minu jaoks kõige olulisem hetk see, e
 
 Esialgu tundus see kõik lihtne ja kiire töö – enne praktikat arvasin ausalt, et saame mängu paari päevaga valmis. Tegelikkuses nõudis see aga palju rohkem aega ja tähelepanu. Kõige aeganõudvamaks osutus dialoogide ülesehitamine ja nende õiges järjekorras seadmine, eriti kui mängijale anti võimalus vale vastuse korral uuesti proovida. Kui oli vaja lisada uus repliik, tuli sageli kogu süsteem uuesti üle vaadata ja ümber teha, kuna dialoogid põhinesid indeksitel. See protsess väsitas päris kiiresti.
 
-Kolm peamist mõtet, mida praktikalt kaasa võtsin:
+**__****Kolm peamist mõtet, mida praktikalt kaasa võtsin:****__**
 
 Isegi väikesed asjad võivad võtta ootamatult palju aega – eriti kui töö nõuab detailsust ja loogilist ülesehitust.
 
