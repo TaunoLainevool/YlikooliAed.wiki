@@ -111,5 +111,5 @@
 <br>
 <a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/Kokkuv%C3%B5te-Renat">Renat</a>
 <br>
-<a href="">Carl-Eric</a>
+<a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/Kokkuv%C3%B5te-Carl%E2%80%90Eric">Carl-Eric</a>
 </details>
