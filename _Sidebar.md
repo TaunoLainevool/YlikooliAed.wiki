@@ -105,7 +105,7 @@
 
 <details>
 <summary><a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/19.06.2025">Kokkuvõte</a></summary>
-<a href="">Ralf</a>
+<a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/Kokkuv%C3%B5te-Ralf">Ralf</a>
 <br>
 <a href="">Tauno</a>
 <br>
