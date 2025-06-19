@@ -23,7 +23,7 @@ Protsess oli intensiivne ja õpetlik. Arendus käis kiiresti, kuid tõi kaasa oo
 
 # Tööpanused
 
-* Tauno - 21%
+* Tauno - 29%
 * Renat - 27%
-* Carl-Eric - 29%
+* Carl-Eric - 21%
 * Ralf - 23%
