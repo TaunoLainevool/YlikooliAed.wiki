@@ -6,8 +6,8 @@ Esialgu tundus see kõik lihtne ja kiire töö – enne praktikat arvasin ausalt
 
 **__****Kolm peamist mõtet, mida praktikalt kaasa võtsin:****__**
 
-Isegi väikesed asjad võivad võtta ootamatult palju aega – eriti kui töö nõuab detailsust ja loogilist ülesehitust.
+* Isegi väikesed asjad võivad võtta ootamatult palju aega – eriti kui töö nõuab detailsust ja loogilist ülesehitust.
 
-Silmanägemine on tähtis töövahend – varem ei olnud mul sellist silmade väsimust, nüüd sain aru, kui oluline on teha pause ja vajadusel kasutada prille.
+* Silmanägemine on tähtis töövahend – varem ei olnud mul sellist silmade väsimust, nüüd sain aru, kui oluline on teha pause ja vajadusel kasutada prille.
 
-Meeskonnatöös ei pea kõigest ise aru saama – oluline on rollid varakult ja targalt jagada, usaldada oma tiimi ning keskenduda oma vastutusvaldkonnale.
+* Meeskonnatöös ei pea kõigest ise aru saama – oluline on rollid varakult ja targalt jagada, usaldada oma tiimi ning keskenduda oma vastutusvaldkonnale.
