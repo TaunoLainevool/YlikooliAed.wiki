@@ -98,7 +98,7 @@
 <br>
 <a href="">Tauno</a>
 <br>
-<a href="">Renat</a>
+<a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/19.06.2025-Renat">Renat</a>
 <br>
 <a href="">Carl-Eric</a>
 </details>
