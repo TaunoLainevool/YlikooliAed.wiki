@@ -31,7 +31,7 @@
 <br>
 <a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/11.06.2025-Renat">Renat</a>
 <br>
-<a href="">Tauno</a>
+<a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/11.06.2025-Tauno">Tauno</a>
 <br>
 </details>
 
