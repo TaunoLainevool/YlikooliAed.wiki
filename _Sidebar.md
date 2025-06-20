@@ -107,7 +107,7 @@
 <summary><a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/Meeskonna-kokkuv%C3%B5te">Kokkuvõte</a></summary>
 <a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/Kokkuv%C3%B5te-Ralf">Ralf</a>
 <br>
-<a href="">Tauno</a>
+<a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/Kokkuv%C3%B5te-Tauno">Tauno</a>
 <br>
 <a href="https://github.com/TaunoLainevool/YlikooliAed/wiki/Kokkuv%C3%B5te-Renat">Renat</a>
 <br>
